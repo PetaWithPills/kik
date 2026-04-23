@@ -1,0 +1,5 @@
+Отчет по тестированию адаптивности
+===================================
+- Desktop: Отображается корректно. Скриншот: screenshot_Desktop.png
+- Tablet: Отображается корректно. Скриншот: screenshot_Tablet.png
+- Smartphone: Отображается корректно. Скриншот: screenshot_Smartphone.png
